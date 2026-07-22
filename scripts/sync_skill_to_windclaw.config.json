@@ -1,0 +1,20 @@
+{
+  "defaultSource": ".agents/skills/market-research-anchor-lines",
+  "workspace": null,
+  "skillsDir": "~/.openclaw-windclaw/users/143589334-d1d6db15baf7/openclaw/workspace/skills",
+  "userId": "143589334-d1d6db15baf7",
+  "allUsers": false,
+  "alsoInstallDir": false,
+  "prune": false,
+  "forceOverwrite": false,
+  "runtimePrefix": "main-",
+  "excludeNames": [
+    ".DS_Store",
+    "__pycache__",
+    ".pytest_cache"
+  ],
+  "excludePatterns": [
+    "*.pyc",
+    "*.pyo"
+  ]
+}

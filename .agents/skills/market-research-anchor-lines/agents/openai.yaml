@@ -1,0 +1,4 @@
+interface:
+  display_name: "Market Research Anchor Lines"
+  short_description: "Research A-share markets with dynamic anchor-line indicators."
+  default_prompt: "Use this skill to analyze a specified A-share market, sector, index, or theme over a specified time window with refreshed data and the six-anchor framework."

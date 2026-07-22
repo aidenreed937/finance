@@ -1,0 +1,14 @@
+# Local/private config
+.claude/settings.local.json
+.windclaw.local.env
+*.local.env
+
+# Python/cache artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local indexes/runtime state
+.codegraph/
+.trellis/.developer
+.trellis/.runtime/

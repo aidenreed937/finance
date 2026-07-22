@@ -1,0 +1,4 @@
+interface:
+  display_name: "Industry Cycle Engines"
+  short_description: "八行业周期引擎与周度交易门"
+  default_prompt: "Use $industry-cycle-engines to build a weekly A-share industry cycle watchlist with stage evidence and invalidation conditions."
